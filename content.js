@@ -8,7 +8,7 @@ window.MARYAM_CONTENT = {
         "Mujhe pehle dar hota tha ke by the time hamari shaadi ho gi, hamara wo honeymoon phase chala jayega, but I was so wrong. I love you now more than ever. This is proof hehe.\nAlso, dekho me tumse seekh raha ese gestures karna jabke me pehle esa nahi tha."
     ],
     "baby": [
-        "Kher mera choro, let's talk about you. You may think sometimes ke I always think of flaws and ye wo, but that is far from the truth. I am so proud of the person you have become. You have grown so much. I mean we have grown so much together. I am so so so so happy."
+        "Kher mera choro, back to you. You may think sometimes ke I always think of flaws and ye wo, but that is far from the truth. I am so proud of the person you have become. You have grown so much. I mean we have grown so much together. I am so so so so happy."
     ],
     "jaan": [
         "Alhamdulillah dekho aap to Rajab ke rozay bhi rakh rahi, matlab bhaiiii Mashaallah. Doosre lehaz se dekho to semester after semester you keep getting better (lowk cooking me with your 4.0s 😫). Ap ka dil, ap ki personality, apke looks, apke baal, apka style and fashion sense to crazyy, every single thing about you is just out of this world bombastic amazing beautiful wonderful. May Allah Taala bless you with all of the happiness in the world, and make us a jori soon, Ameen ❤️."
