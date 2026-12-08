@@ -7,7 +7,7 @@ const chapterLabels = {bulbul:'Bulbul', billi:'Moti Billi', baby:'Baby', jaan:'J
 const themes = {
   bulbul: { caption: 'The Bulbul garden', nickname: 'Meri Bulbul', color: '#f2f6f8' },
   billi: { caption: 'The Moti Billi corner', nickname: 'Meri Moti Billi', color: '#fcf2e8' },
-  baby: { caption: 'A little love-note world', nickname: 'Meri Baby', color: '#fff0f4' },
+  baby: { caption: 'Meri baby ki duniya', nickname: 'Meri Baby', color: '#fff0f4' },
   jaan: { caption: 'The Jaan evening', nickname: 'Meri Jaan', color: '#291e31' }
 };
 function setTheme(name, animate = true) {
