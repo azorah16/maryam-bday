@@ -5,7 +5,7 @@ window.MARYAM_CONTENT = {
         "I hope you have the most wonderful day, year, life, and everything!!! I know you better than I know myself, and I love you all the more. There is honestly so much I could write but lowk stack overflow ho jayega."
     ],
     "billi": [
-        "Mujhe pehle dar hota tha ke by the time hamari shaadi ho gi, hamara wo honeymoon phase chala jayega, but I was so wrong. I love you now more than ever. This is proof hehe.\nAlso, dekho me tumse seekh raha ese gestures karna jabke me pehle esa nahi tha."
+        "Mujhe pehle dar hota tha ke by the time hamari shaadi ho gi, hamara wo honeymoon phase chala jayega, but I was so wrong. I love you now more than ever. This is proof hehe. Also, dekho me tumse seekh raha ese gestures karna jabke me pehle esa nahi tha."
     ],
     "baby": [
         "Kher mera choro, back to you. You may think sometimes ke I always think of flaws and ye wo, but that is far from the truth. I am so proud of the person you have become. You have grown so much. I mean we have grown so much together. I am so so so so happy."
