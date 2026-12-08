@@ -28,7 +28,6 @@ function setTheme(name, animate = true) {
   const birthdayName = themes[name].nickname.toLowerCase();
   document.querySelectorAll('[data-birthday-name]').forEach(el => { el.textContent = `${birthdayName}!!!`; });
   document.querySelectorAll('[data-birthday-heading]').forEach(el => { el.textContent = `Happy birthday ${birthdayName}!!!`; });
-  try { localStorage.setItem('maryam-birthday-theme', name); } catch (_) { /* Theme still works without storage. */ }
   document.querySelectorAll('a[href^="index.html"], a[href^="sorry.html"]').forEach(link => {
     if (link.hasAttribute('data-home') || link.hasAttribute('data-chapter')) return;
     link.href = `${link.getAttribute('href').split('?')[0]}?theme=${name}`;
@@ -107,9 +106,10 @@ function renderBirthday(name) {
   });
 }
 
-let savedTheme;
-try { savedTheme = localStorage.getItem('maryam-birthday-theme'); } catch (_) {}
-setTheme(new URLSearchParams(location.search).get('theme') || savedTheme || 'bulbul', false);
+setTheme(
+  new URLSearchParams(location.search).get('theme') || 'bulbul',
+  false
+);
 document.querySelectorAll('[data-theme-choice]').forEach(button => button.addEventListener('click', () => setTheme(button.dataset.themeChoice)));
 window.addEventListener('popstate', () => setTheme(new URLSearchParams(location.search).get('theme') || 'bulbul', false));
 const no = document.querySelector('#nahi');
